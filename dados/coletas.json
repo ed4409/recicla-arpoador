@@ -1,0 +1,72 @@
+[
+    {
+        "codigo": 2,
+        "material": "Papelão",
+        "peso": 8.0,
+        "data": "23/11/2026",
+        "responsavel": "joao"
+    },
+    {
+        "codigo": 3,
+        "material": "Plástico",
+        "peso": 20.0,
+        "data": "23/11/2026",
+        "responsavel": "bet"
+    },
+    {
+        "codigo": 4,
+        "material": "Papel",
+        "peso": 15.0,
+        "data": "23/11/2026",
+        "responsavel": "maria"
+    },
+    {
+        "codigo": 5,
+        "material": "Papel",
+        "peso": 5.0,
+        "data": "23/11/2026",
+        "responsavel": "4"
+    },
+    {
+        "codigo": 6,
+        "material": "Papel",
+        "peso": 5.5,
+        "data": "23/11/2026",
+        "responsavel": "maria"
+    },
+    {
+        "codigo": 7,
+        "material": "Metal",
+        "peso": 14.0,
+        "data": "23/11/2026",
+        "responsavel": "theo"
+    },
+    {
+        "codigo": 8,
+        "material": "Vidro",
+        "peso": 27.0,
+        "data": "27/11/2026",
+        "responsavel": "jorge"
+    },
+    {
+        "codigo": 9,
+        "material": "Papelão",
+        "peso": 30.0,
+        "data": "27/11/2026",
+        "responsavel": "batman"
+    },
+    {
+        "codigo": 10,
+        "material": "Plástico",
+        "peso": 18.0,
+        "data": "27/11/2026",
+        "responsavel": "rodolfo"
+    },
+    {
+        "codigo": 11,
+        "material": "Metal",
+        "peso": 20.0,
+        "data": "27/11/2026",
+        "responsavel": "joaquim"
+    }
+]
